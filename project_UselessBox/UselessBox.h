@@ -64,7 +64,10 @@ class Capteur{
 
     //function get
     string getNom() const { return nom; }
-	
+    virtual bool estDeclenche() = 0;
+    virtual float lire() = 0;
+ 
+
 	protected:
     string nom;
     uint8_t pin;
